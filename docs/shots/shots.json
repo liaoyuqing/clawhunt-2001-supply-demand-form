@@ -1,0 +1,263 @@
+[
+  {
+    "scene": "before",
+    "file": "docs/shots/ac1-before.png",
+    "bytes": 64241,
+    "submit_disabled": true,
+    "low_count": 0,
+    "badge_count": 0,
+    "fields": [
+      {
+        "field": "publisher",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "type",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "industry",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "category",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "budget_tier",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "visibility",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "expected_window",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      }
+    ]
+  },
+  {
+    "scene": "after",
+    "file": "docs/shots/ac1-after.png",
+    "bytes": 77990,
+    "submit_disabled": false,
+    "low_count": 0,
+    "badge_count": 6,
+    "fields": [
+      {
+        "field": "publisher",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "type",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "high",
+        "badge_text": "高",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "industry",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "high",
+        "badge_text": "高",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "category",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "high",
+        "badge_text": "高",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "budget_tier",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "medium",
+        "badge_text": "中",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "visibility",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "high",
+        "badge_text": "高",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "expected_window",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "medium",
+        "badge_text": "中",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "file": "docs/shots/ac1-low.png",
+    "bytes": 81842,
+    "submit_disabled": true,
+    "low_count": 3,
+    "badge_count": 5,
+    "fields": [
+      {
+        "field": "publisher",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "type",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "high",
+        "badge_text": "高",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "industry",
+        "conf_state": "pending",
+        "classes": "sd-form__row is-low",
+        "badge": "low",
+        "badge_text": "低",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": true,
+        "confirm_btn": true
+      },
+      {
+        "field": "category",
+        "conf_state": "pending",
+        "classes": "sd-form__row is-low",
+        "badge": "low",
+        "badge_text": "低",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": true,
+        "confirm_btn": true
+      },
+      {
+        "field": "budget_tier",
+        "conf_state": "pending",
+        "classes": "sd-form__row is-low",
+        "badge": "low",
+        "badge_text": "低",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": true,
+        "confirm_btn": true
+      },
+      {
+        "field": "visibility",
+        "conf_state": "confirmed",
+        "classes": "sd-form__row",
+        "badge": "medium",
+        "badge_text": "中",
+        "evidence_pop": true,
+        "evidence_mark": true,
+        "low_bar": false,
+        "confirm_btn": false
+      },
+      {
+        "field": "expected_window",
+        "conf_state": "empty",
+        "classes": "sd-form__row",
+        "badge": null,
+        "badge_text": null,
+        "evidence_pop": false,
+        "evidence_mark": false,
+        "low_bar": false,
+        "confirm_btn": false
+      }
+    ]
+  }
+]

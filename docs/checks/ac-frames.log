@@ -1,0 +1,16 @@
+AC编号｜状态项｜期望值｜实测值｜证据文件
+AC1｜before·截图文件｜存在且大于 1KB｜64241 字节｜docs/shots/ac1-before.png
+AC1｜预填前·置信度徽标数｜0｜0｜docs/shots/ac1-before.png
+AC1｜预填前·提交按钮｜禁用｜禁用｜docs/shots/ac1-before.png
+AC1｜预填前·标黄待确认字段数｜0｜0｜docs/shots/ac1-before.png
+AC1｜after·截图文件｜存在且大于 1KB｜77990 字节｜docs/shots/ac1-after.png
+AC1｜预填后·带置信度徽标的字段数｜6（发布企业由员工手选，AI 不预填）｜6｜docs/shots/ac1-after.png
+AC1｜预填后·各字段置信度档位｜high/low 按分数取值｜type=high，industry=high，category=high，budget_tier=medium，visibility=high，expected_window=medium｜docs/shots/ac1-after.png
+AC1｜预填后·原文依据浮层与高亮句数｜6｜6｜docs/shots/ac1-after.png
+AC1｜预填后·提交按钮｜可用（必填项与低置信度均已完成）｜可用｜docs/shots/ac1-after.png
+AC1｜预填后·标黄待确认字段数｜0｜0｜docs/shots/ac1-after.png
+AC1｜low·截图文件｜存在且大于 1KB｜81842 字节｜docs/shots/ac1-low.png
+AC1｜低置信度·标黄字段数｜3｜3｜docs/shots/ac1-low.png
+AC1｜低置信度·待确认字段名｜industry/category/budget_tier｜industry，category，budget_tier｜docs/shots/ac1-low.png
+AC1｜低置信度·逐项确认按钮数｜3｜3｜docs/shots/ac1-low.png
+AC1｜低置信度·提交按钮｜禁用｜禁用｜docs/shots/ac1-low.png

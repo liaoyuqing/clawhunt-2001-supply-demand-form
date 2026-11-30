@@ -1,0 +1,36 @@
+﻿# 实测日志（由命令直接产出，未手写）
+# 采集时间：2026-11-30（Asia/Shanghai）
+
+## npx tsc --noEmit
+
+TYPECHECK_EXIT=0
+
+## npx vitest run
+
+ RUN  v2.1.9 .
+
+ ✓ tests/ai-prefill.spec.tsx (9 tests) 1142ms
+   ✓ AC1 预填前 / 预填后 / 低置信度提示三种状态 > AC1-8 点击 AI 预填按钮会真实调用抽取桩并回写表单 402ms
+ ✓ tests/dict-fields.spec.tsx (10 tests) 1307ms
+
+ Test Files  2 passed (2)
+      Tests  19 passed (19)
+   Start at  10:52:36
+   Duration  33.63s (transform 9.52s, setup 881ms, collect 47.88s, tests 2.45s, environment 2.55s, prepare 491ms)
+TEST_EXIT=0
+
+## npm run build
+
+> clawhunt-2001-supply-demand-form@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 3899 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB │ gzip:   0.33 kB
+dist/assets/index-BlAo6qwr.css  133.70 kB │ gzip:  14.65 kB
+dist/assets/index-BWkoTZ8T.js   424.04 kB │ gzip: 135.24 kB
+✓ built in 35.18s
+BUILD_EXIT=0
